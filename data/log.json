@@ -1,5 +1,33 @@
 [
   {
+    "ts": "2026-11-28T17:26:48+00:00",
+    "player": "Cam Taylor-Britt",
+    "team": "Indianapolis Colts",
+    "from": "Injured Reserve",
+    "to": "Questionable"
+  },
+  {
+    "ts": "2026-11-28T17:26:48+00:00",
+    "player": "Davis Allen",
+    "team": "Los Angeles Rams",
+    "from": "Doubtful",
+    "to": "Out"
+  },
+  {
+    "ts": "2026-11-28T17:26:48+00:00",
+    "player": "Davante Adams",
+    "team": "Los Angeles Rams",
+    "from": "Cleared",
+    "to": "Injured Reserve"
+  },
+  {
+    "ts": "2026-11-28T17:26:48+00:00",
+    "player": "Myles Garrett",
+    "team": "Los Angeles Rams",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-11-28T07:13:14+00:00",
     "player": "Zachary Carter",
     "team": "Arizona Cardinals",
@@ -3468,34 +3496,6 @@
     "ts": "2026-11-26T03:26:40+00:00",
     "player": "Frankie Luvu",
     "team": "Washington Commanders",
-    "from": "Active",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-26T03:26:40+00:00",
-    "player": "Jordan Love",
-    "team": "Green Bay Packers",
-    "from": "Active",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-26T03:26:40+00:00",
-    "player": "Jessie Bates III",
-    "team": "Jacksonville Jaguars",
-    "from": "Active",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-26T03:26:40+00:00",
-    "player": "Maximus Pulley",
-    "team": "Los Angeles Rams",
-    "from": "Active",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-11-26T03:26:40+00:00",
-    "player": "Yaya Diaby",
-    "team": "Tampa Bay Buccaneers",
     "from": "Active",
     "to": "Cleared"
   }
