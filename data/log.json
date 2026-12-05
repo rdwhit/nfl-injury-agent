@@ -1,5 +1,61 @@
 [
   {
+    "ts": "2026-12-05T11:40:59+00:00",
+    "player": "George Karlaftis",
+    "team": "Kansas City Chiefs",
+    "from": "Cleared",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-05T11:40:59+00:00",
+    "player": "Chris Jones",
+    "team": "Kansas City Chiefs",
+    "from": "Cleared",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-05T11:40:59+00:00",
+    "player": "Kamren Kinchens",
+    "team": "Los Angeles Rams",
+    "from": "Cleared",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-05T11:40:59+00:00",
+    "player": "Quentin Lake",
+    "team": "Los Angeles Rams",
+    "from": "Cleared",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-05T11:40:59+00:00",
+    "player": "Drue Tranquill",
+    "team": "Kansas City Chiefs",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-05T11:40:59+00:00",
+    "player": "Davis Allen",
+    "team": "Los Angeles Rams",
+    "from": "Injured Reserve",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-05T11:40:59+00:00",
+    "player": "Diego Pounds",
+    "team": "Kansas City Chiefs",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-05T11:40:59+00:00",
+    "player": "Brennan Presley",
+    "team": "Los Angeles Rams",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-05T02:49:39+00:00",
     "player": "Evan Hull",
     "team": "Arizona Cardinals",
@@ -3442,61 +3498,5 @@
     "team": "Tennessee Titans",
     "from": "Cleared",
     "to": "Active"
-  },
-  {
-    "ts": "2026-12-02T14:59:19+00:00",
-    "player": "Nick Cross",
-    "team": "Washington Commanders",
-    "from": "Cleared",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-02T14:59:19+00:00",
-    "player": "Jeremy Reaves",
-    "team": "Washington Commanders",
-    "from": "Cleared",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-02T14:59:19+00:00",
-    "player": "Treylon Burks",
-    "team": "Washington Commanders",
-    "from": "Active",
-    "to": "Questionable"
-  },
-  {
-    "ts": "2026-12-02T14:59:19+00:00",
-    "player": "Andrew Billings",
-    "team": "Arizona Cardinals",
-    "from": "Active",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-02T14:59:19+00:00",
-    "player": "Jack Gibbens",
-    "team": "Arizona Cardinals",
-    "from": "Active",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-02T14:59:19+00:00",
-    "player": "Jaelan Phillips",
-    "team": "Carolina Panthers",
-    "from": "Active",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-02T14:59:19+00:00",
-    "player": "Devin Lloyd",
-    "team": "Carolina Panthers",
-    "from": "Active",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-02T14:59:19+00:00",
-    "player": "Xavier Legette",
-    "team": "Carolina Panthers",
-    "from": "Active",
-    "to": "Cleared"
   }
 ]
