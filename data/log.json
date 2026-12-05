@@ -1,5 +1,89 @@
 [
   {
+    "ts": "2026-12-05T20:11:03+00:00",
+    "player": "Zaire Mitchell-Paden",
+    "team": "Cleveland Browns",
+    "from": "Cleared",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-05T20:11:03+00:00",
+    "player": "Jimmy Horn Jr.",
+    "team": "Cleveland Browns",
+    "from": "Available",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-05T20:11:03+00:00",
+    "player": "Carsen Ryan",
+    "team": "Cleveland Browns",
+    "from": "Cleared",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-05T20:11:03+00:00",
+    "player": "Harold Fannin Jr.",
+    "team": "Cleveland Browns",
+    "from": "Questionable",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-05T20:11:03+00:00",
+    "player": "Josh Kelly",
+    "team": "Houston Texans",
+    "from": "Available",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-05T20:11:03+00:00",
+    "player": "Jake Hummel",
+    "team": "Houston Texans",
+    "from": "Out",
+    "to": "Injured Reserve"
+  },
+  {
+    "ts": "2026-12-05T20:11:03+00:00",
+    "player": "Jessie Bates III",
+    "team": "Jacksonville Jaguars",
+    "from": "Cleared",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-05T20:11:03+00:00",
+    "player": "Jamree Kromah",
+    "team": "Cleveland Browns",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-05T20:11:03+00:00",
+    "player": "Parker Brailsford",
+    "team": "Cleveland Browns",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-05T20:11:03+00:00",
+    "player": "Quinshon Judkins",
+    "team": "Cleveland Browns",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-05T20:11:03+00:00",
+    "player": "Nico Collins",
+    "team": "Houston Texans",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-05T20:11:03+00:00",
+    "player": "Travis Hunter",
+    "team": "Jacksonville Jaguars",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-05T11:40:59+00:00",
     "player": "George Karlaftis",
     "team": "Kansas City Chiefs",
@@ -3414,89 +3498,5 @@
     "team": "Pittsburgh Steelers",
     "from": "Out",
     "to": "Injured Reserve"
-  },
-  {
-    "ts": "2026-12-02T14:59:19+00:00",
-    "player": "Jacob Cowing",
-    "team": "San Francisco 49ers",
-    "from": "Cleared",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-02T14:59:19+00:00",
-    "player": "Demarcus Robinson",
-    "team": "San Francisco 49ers",
-    "from": "Cleared",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-02T14:59:19+00:00",
-    "player": "Nick Bosa",
-    "team": "San Francisco 49ers",
-    "from": "Cleared",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-02T14:59:19+00:00",
-    "player": "Ji'Ayir Brown",
-    "team": "San Francisco 49ers",
-    "from": "Cleared",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-02T14:59:19+00:00",
-    "player": "Osa Odighizuwa",
-    "team": "San Francisco 49ers",
-    "from": "Available",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-02T14:59:19+00:00",
-    "player": "Josh Jobe",
-    "team": "Seattle Seahawks",
-    "from": "Available",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-02T14:59:19+00:00",
-    "player": "Tory Horton",
-    "team": "Seattle Seahawks",
-    "from": "Cleared",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-02T14:59:19+00:00",
-    "player": "Drew Lock",
-    "team": "Seattle Seahawks",
-    "from": "Active",
-    "to": "Injured Reserve"
-  },
-  {
-    "ts": "2026-12-02T14:59:19+00:00",
-    "player": "Sean Tucker",
-    "team": "Tampa Bay Buccaneers",
-    "from": "Cleared",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-02T14:59:19+00:00",
-    "player": "Ted Hurst III",
-    "team": "Tampa Bay Buccaneers",
-    "from": "Cleared",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-02T14:59:19+00:00",
-    "player": "Jacob Martin",
-    "team": "Tennessee Titans",
-    "from": "Available",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-02T14:59:19+00:00",
-    "player": "Anthony Hill Jr.",
-    "team": "Tennessee Titans",
-    "from": "Cleared",
-    "to": "Active"
   }
 ]
