@@ -1,5 +1,75 @@
 [
   {
+    "ts": "2026-12-17T19:37:38+00:00",
+    "player": "Keleki Latu",
+    "team": "Buffalo Bills",
+    "from": "Questionable",
+    "to": "Out"
+  },
+  {
+    "ts": "2026-12-17T19:37:38+00:00",
+    "player": "Xavier Legette",
+    "team": "Carolina Panthers",
+    "from": "Cleared",
+    "to": "Injured Reserve"
+  },
+  {
+    "ts": "2026-12-17T19:37:38+00:00",
+    "player": "Christian Watson",
+    "team": "Green Bay Packers",
+    "from": "Active",
+    "to": "Questionable"
+  },
+  {
+    "ts": "2026-12-17T19:37:38+00:00",
+    "player": "Jaylin Simpson",
+    "team": "Miami Dolphins",
+    "from": "Questionable",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-17T19:37:38+00:00",
+    "player": "Bryan Hudson",
+    "team": "New York Giants",
+    "from": "Doubtful",
+    "to": "Out"
+  },
+  {
+    "ts": "2026-12-17T19:37:38+00:00",
+    "player": "Zach Frazier",
+    "team": "Pittsburgh Steelers",
+    "from": "Doubtful",
+    "to": "Questionable"
+  },
+  {
+    "ts": "2026-12-17T19:37:38+00:00",
+    "player": "Solomon Thomas",
+    "team": "Tennessee Titans",
+    "from": "Cleared",
+    "to": "Questionable"
+  },
+  {
+    "ts": "2026-12-17T19:37:38+00:00",
+    "player": "Tony Adams",
+    "team": "Tennessee Titans",
+    "from": "Questionable",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-17T19:37:38+00:00",
+    "player": "Micah Robinson",
+    "team": "Tennessee Titans",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-17T19:37:38+00:00",
+    "player": "Will Lee III",
+    "team": "Carolina Panthers",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-17T05:22:37+00:00",
     "player": "Coby Bryant",
     "team": "Chicago Bears",
@@ -3428,75 +3498,5 @@
     "team": "New York Giants",
     "from": "Cleared",
     "to": "Questionable"
-  },
-  {
-    "ts": "2026-12-15T11:54:57+00:00",
-    "player": "Tavierre Thomas",
-    "team": "New York Giants",
-    "from": "Out",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-15T11:54:57+00:00",
-    "player": "Aaron Stinnie",
-    "team": "New York Giants",
-    "from": "Out",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-15T11:54:57+00:00",
-    "player": "J.C. Davis",
-    "team": "New York Giants",
-    "from": "Out",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-15T11:54:57+00:00",
-    "player": "CJ Okoye",
-    "team": "New York Giants",
-    "from": "Out",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-15T11:54:57+00:00",
-    "player": "Theo Johnson",
-    "team": "New York Giants",
-    "from": "Out",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-15T11:54:57+00:00",
-    "player": "Jack Heflin",
-    "team": "New York Jets",
-    "from": "Out",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-15T11:54:57+00:00",
-    "player": "Jelani Woods",
-    "team": "New York Jets",
-    "from": "Out",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-15T11:54:57+00:00",
-    "player": "Trevin Wallace",
-    "team": "New York Jets",
-    "from": "Out",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-15T11:54:57+00:00",
-    "player": "Jarvis Brownlee Jr.",
-    "team": "New York Jets",
-    "from": "Out",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-15T11:54:57+00:00",
-    "player": "Tim Patrick",
-    "team": "New York Jets",
-    "from": "Out",
-    "to": "Active"
   }
 ]
