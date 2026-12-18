@@ -1,5 +1,33 @@
 [
   {
+    "ts": "2026-12-18T17:34:13+00:00",
+    "player": "Joe Burrow",
+    "team": "Cincinnati Bengals",
+    "from": "Questionable",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-18T17:34:13+00:00",
+    "player": "Karl Brooks",
+    "team": "Green Bay Packers",
+    "from": "Doubtful",
+    "to": "Out"
+  },
+  {
+    "ts": "2026-12-18T17:34:13+00:00",
+    "player": "Trevor Lawrence",
+    "team": "Jacksonville Jaguars",
+    "from": "Questionable",
+    "to": "Out"
+  },
+  {
+    "ts": "2026-12-18T17:34:13+00:00",
+    "player": "Bucky Irving",
+    "team": "Tampa Bay Buccaneers",
+    "from": "Questionable",
+    "to": "Out"
+  },
+  {
     "ts": "2026-12-18T09:19:24+00:00",
     "player": "Quentin Johnston",
     "team": "Los Angeles Chargers",
@@ -3469,34 +3497,6 @@
     "player": "Matt Dickerson",
     "team": "Jacksonville Jaguars",
     "from": "Injured Reserve",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-16T05:46:29+00:00",
-    "player": "Tarheeb Still",
-    "team": "Los Angeles Chargers",
-    "from": "Active",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-16T05:46:29+00:00",
-    "player": "Quintin Morris",
-    "team": "Jacksonville Jaguars",
-    "from": "Active",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-16T05:46:29+00:00",
-    "player": "Dennis Gardeck",
-    "team": "Jacksonville Jaguars",
-    "from": "Active",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-16T05:46:29+00:00",
-    "player": "Austin Trammell",
-    "team": "Jacksonville Jaguars",
-    "from": "Active",
     "to": "Cleared"
   }
 ]
