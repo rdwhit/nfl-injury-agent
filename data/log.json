@@ -1,5 +1,54 @@
 [
   {
+    "ts": "2026-12-20T11:52:10+00:00",
+    "player": "Rome Odunze",
+    "team": "Chicago Bears",
+    "from": "Cleared",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-20T11:52:10+00:00",
+    "player": "Luther Burden III",
+    "team": "Chicago Bears",
+    "from": "Cleared",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-20T11:52:10+00:00",
+    "player": "Caleb Williams",
+    "team": "Chicago Bears",
+    "from": "Cleared",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-20T11:52:10+00:00",
+    "player": "Dillon Thieneman",
+    "team": "Chicago Bears",
+    "from": "Out",
+    "to": "Questionable"
+  },
+  {
+    "ts": "2026-12-20T11:52:10+00:00",
+    "player": "Sam Roush",
+    "team": "Chicago Bears",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-20T11:52:10+00:00",
+    "player": "Cairo Santos",
+    "team": "Chicago Bears",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-20T11:52:10+00:00",
+    "player": "Keyshaun Elliott",
+    "team": "Chicago Bears",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-20T04:28:55+00:00",
     "player": "Phillip Dorsett II",
     "team": "Arizona Cardinals",
@@ -3447,55 +3496,6 @@
     "ts": "2026-12-16T23:53:44+00:00",
     "player": "Xavier Hutchinson",
     "team": "Houston Texans",
-    "from": "Active",
-    "to": "Questionable"
-  },
-  {
-    "ts": "2026-12-16T23:53:44+00:00",
-    "player": "Tank Dell",
-    "team": "Houston Texans",
-    "from": "Active",
-    "to": "Questionable"
-  },
-  {
-    "ts": "2026-12-16T23:53:44+00:00",
-    "player": "Naquan Jones",
-    "team": "Houston Texans",
-    "from": "Cleared",
-    "to": "Questionable"
-  },
-  {
-    "ts": "2026-12-16T23:53:44+00:00",
-    "player": "Reed Blankenship",
-    "team": "Houston Texans",
-    "from": "Cleared",
-    "to": "Questionable"
-  },
-  {
-    "ts": "2026-12-16T23:53:44+00:00",
-    "player": "Logan Hall",
-    "team": "Houston Texans",
-    "from": "Cleared",
-    "to": "Questionable"
-  },
-  {
-    "ts": "2026-12-16T23:53:44+00:00",
-    "player": "Kayshon Boutte",
-    "team": "Houston Texans",
-    "from": "Questionable",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-16T23:53:44+00:00",
-    "player": "Drew Ogletree",
-    "team": "Indianapolis Colts",
-    "from": "Active",
-    "to": "Questionable"
-  },
-  {
-    "ts": "2026-12-16T23:53:44+00:00",
-    "player": "Bhayshul Tuten",
-    "team": "Jacksonville Jaguars",
     "from": "Active",
     "to": "Questionable"
   }
