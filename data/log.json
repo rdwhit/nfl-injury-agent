@@ -1,5 +1,68 @@
 [
   {
+    "ts": "2026-12-21T14:44:10+00:00",
+    "player": "Mark Andrews",
+    "team": "Baltimore Ravens",
+    "from": "Cleared",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-21T14:44:10+00:00",
+    "player": "Amon-Ra St. Brown",
+    "team": "Detroit Lions",
+    "from": "Out",
+    "to": "Questionable"
+  },
+  {
+    "ts": "2026-12-21T14:44:10+00:00",
+    "player": "Dalton Schultz",
+    "team": "Houston Texans",
+    "from": "Cleared",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-21T14:44:10+00:00",
+    "player": "Jordan Mason",
+    "team": "Minnesota Vikings",
+    "from": "Cleared",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-21T14:44:10+00:00",
+    "player": "Aaron Jones Sr.",
+    "team": "Minnesota Vikings",
+    "from": "Cleared",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-21T14:44:10+00:00",
+    "player": "Rashod Bateman",
+    "team": "Baltimore Ravens",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-21T14:44:10+00:00",
+    "player": "Ka'imi Fairbairn",
+    "team": "Houston Texans",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-21T14:44:10+00:00",
+    "player": "Josh Oliver",
+    "team": "Minnesota Vikings",
+    "from": "Injured Reserve",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-21T14:44:10+00:00",
+    "player": "Tai Felton",
+    "team": "Minnesota Vikings",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-21T04:54:57+00:00",
     "player": "Trey McBride",
     "team": "Arizona Cardinals",
@@ -3433,69 +3496,6 @@
     "ts": "2026-12-18T21:46:02+00:00",
     "player": "Bam Knight",
     "team": "Arizona Cardinals",
-    "from": "Questionable",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-18T21:46:02+00:00",
-    "player": "Zachariah Branch",
-    "team": "Atlanta Falcons",
-    "from": "Questionable",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-18T21:46:02+00:00",
-    "player": "Cameron Thomas",
-    "team": "Atlanta Falcons",
-    "from": "Questionable",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-18T21:46:02+00:00",
-    "player": "Zach Harrison",
-    "team": "Atlanta Falcons",
-    "from": "Questionable",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-18T21:46:02+00:00",
-    "player": "C.J. Henderson",
-    "team": "Atlanta Falcons",
-    "from": "Questionable",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-18T21:46:02+00:00",
-    "player": "Sydney Brown",
-    "team": "Atlanta Falcons",
-    "from": "Questionable",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-18T21:46:02+00:00",
-    "player": "Beaux Collins",
-    "team": "Atlanta Falcons",
-    "from": "Questionable",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-18T21:46:02+00:00",
-    "player": "Brandon Dorlus",
-    "team": "Atlanta Falcons",
-    "from": "Questionable",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-18T21:46:02+00:00",
-    "player": "Gervon Dexter Sr.",
-    "team": "Atlanta Falcons",
-    "from": "Questionable",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-18T21:46:02+00:00",
-    "player": "Kyle Pitts Sr.",
-    "team": "Atlanta Falcons",
     "from": "Questionable",
     "to": "Active"
   }
