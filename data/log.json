@@ -1,5 +1,236 @@
 [
   {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Teagan Quitoriano",
+    "team": "Arizona Cardinals",
+    "from": "Questionable",
+    "to": "Injured Reserve"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Cam Lewis",
+    "team": "Chicago Bears",
+    "from": "Doubtful",
+    "to": "Questionable"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Jonah Jackson",
+    "team": "Chicago Bears",
+    "from": "Cleared",
+    "to": "Questionable"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Buddy Johnson",
+    "team": "Chicago Bears",
+    "from": "Active",
+    "to": "Questionable"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Zavier Scott",
+    "team": "Chicago Bears",
+    "from": "Cleared",
+    "to": "Injured Reserve"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Swayze Bozeman",
+    "team": "Cincinnati Bengals",
+    "from": "Questionable",
+    "to": "Out"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Cedric Johnson",
+    "team": "Cincinnati Bengals",
+    "from": "Cleared",
+    "to": "Out"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Joe Burrow",
+    "team": "Cincinnati Bengals",
+    "from": "Active",
+    "to": "Questionable"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Seth McLaughlin",
+    "team": "Detroit Lions",
+    "from": "Cleared",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Lukas Van Ness",
+    "team": "Green Bay Packers",
+    "from": "Active",
+    "to": "Questionable"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Kamal Hadden",
+    "team": "Green Bay Packers",
+    "from": "Active",
+    "to": "Questionable"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Aaron Banks",
+    "team": "Green Bay Packers",
+    "from": "Questionable",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Christian Watson",
+    "team": "Green Bay Packers",
+    "from": "Active",
+    "to": "Questionable"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Dylan Horton",
+    "team": "Houston Texans",
+    "from": "Available",
+    "to": "Injured Reserve"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Ed Ingram",
+    "team": "Houston Texans",
+    "from": "Questionable",
+    "to": "Doubtful"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Micheal Clemons",
+    "team": "Indianapolis Colts",
+    "from": "Active",
+    "to": "Questionable"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Cole Van Lanen",
+    "team": "Jacksonville Jaguars",
+    "from": "Out",
+    "to": "Injured Reserve"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Keir Thomas II",
+    "team": "Los Angeles Rams",
+    "from": "Cleared",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Daniel Carlson",
+    "team": "Miami Dolphins",
+    "from": "Cleared",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Chaz Chambliss",
+    "team": "Minnesota Vikings",
+    "from": "Available",
+    "to": "Questionable"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Aaron Jones Sr.",
+    "team": "Minnesota Vikings",
+    "from": "Active",
+    "to": "Questionable"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "T.J. Hockenson",
+    "team": "Minnesota Vikings",
+    "from": "Active",
+    "to": "Questionable"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Paulson Adebo",
+    "team": "New York Giants",
+    "from": "Cleared",
+    "to": "Questionable"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Stefon Diggs",
+    "team": "Washington Commanders",
+    "from": "Active",
+    "to": "Questionable"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Cole Kmet",
+    "team": "Chicago Bears",
+    "from": "Injured Reserve",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Barrett Carter",
+    "team": "Cincinnati Bengals",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Justin Joly",
+    "team": "Miami Dolphins",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Blake Cashman",
+    "team": "Minnesota Vikings",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Tavierre Thomas",
+    "team": "New York Giants",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Jawhar Jordan",
+    "team": "Houston Texans",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "DeAndre Carter",
+    "team": "Detroit Lions",
+    "from": "Questionable",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Stephen Carlson",
+    "team": "Chicago Bears",
+    "from": "Injured Reserve",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-22T22:52:33+00:00",
+    "player": "Emmanuel Forbes Jr.",
+    "team": "Los Angeles Rams",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-22T16:34:40+00:00",
     "player": "Wydett Williams Jr.",
     "team": "Arizona Cardinals",
@@ -3266,237 +3497,6 @@
     "player": "Cole Van Lanen",
     "team": "Jacksonville Jaguars",
     "from": "Cleared",
-    "to": "Questionable"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "Daniel Faalele",
-    "team": "Jacksonville Jaguars",
-    "from": "Cleared",
-    "to": "Questionable"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "LeQuint Allen Jr.",
-    "team": "Jacksonville Jaguars",
-    "from": "Active",
-    "to": "Questionable"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "Trey Zuhn III",
-    "team": "Las Vegas Raiders",
-    "from": "Questionable",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "JJ Pegues",
-    "team": "Las Vegas Raiders",
-    "from": "Questionable",
-    "to": "Out"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "Darrell Luter Jr.",
-    "team": "Las Vegas Raiders",
-    "from": "Questionable",
-    "to": "Out"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "Jack Bech",
-    "team": "Las Vegas Raiders",
-    "from": "Questionable",
-    "to": "Out"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "Jeremy Chinn",
-    "team": "Las Vegas Raiders",
-    "from": "Questionable",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "Dont'e Thornton Jr.",
-    "team": "Las Vegas Raiders",
-    "from": "Active",
-    "to": "Out"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "Carter Runyon",
-    "team": "Las Vegas Raiders",
-    "from": "Active",
-    "to": "Out"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "Dalton Johnson",
-    "team": "Las Vegas Raiders",
-    "from": "Active",
-    "to": "Out"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "Ty Simpson",
-    "team": "Los Angeles Rams",
-    "from": "Active",
-    "to": "Out"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "Myles Garrett",
-    "team": "Los Angeles Rams",
-    "from": "Questionable",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "Brennan Presley",
-    "team": "Los Angeles Rams",
-    "from": "Active",
-    "to": "Out"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "Maximus Pulley",
-    "team": "Los Angeles Rams",
-    "from": "Cleared",
-    "to": "Out"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "Larrell Murchison",
-    "team": "Los Angeles Rams",
-    "from": "Active",
-    "to": "Out"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "Desjuan Johnson",
-    "team": "Los Angeles Rams",
-    "from": "Active",
-    "to": "Out"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "Jalen Reagor",
-    "team": "Miami Dolphins",
-    "from": "Cleared",
-    "to": "Questionable"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "Zayne Anderson",
-    "team": "Miami Dolphins",
-    "from": "Active",
-    "to": "Questionable"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "Jonah Savaiinaea",
-    "team": "Miami Dolphins",
-    "from": "Cleared",
-    "to": "Questionable"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "Kyle Louis",
-    "team": "Miami Dolphins",
-    "from": "Cleared",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "Kaden Elliss",
-    "team": "New Orleans Saints",
-    "from": "Active",
-    "to": "Questionable"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "Deonte Banks",
-    "team": "New York Giants",
-    "from": "Cleared",
-    "to": "Questionable"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "Devin Singletary",
-    "team": "New York Giants",
-    "from": "Cleared",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "Tim Patrick",
-    "team": "New York Jets",
-    "from": "Active",
-    "to": "Out"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "Marcelino McCrary-Ball",
-    "team": "New York Jets",
-    "from": "Questionable",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "Max Mitchell",
-    "team": "New York Jets",
-    "from": "Questionable",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "Jelani Woods",
-    "team": "New York Jets",
-    "from": "Active",
-    "to": "Out"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "Trevin Wallace",
-    "team": "New York Jets",
-    "from": "Active",
-    "to": "Out"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "Jaden Keller",
-    "team": "New York Jets",
-    "from": "Available",
-    "to": "Out"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "Jack Heflin",
-    "team": "New York Jets",
-    "from": "Active",
-    "to": "Out"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "Jake Elliott",
-    "team": "Philadelphia Eagles",
-    "from": "Cleared",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "Eli Stowers",
-    "team": "Philadelphia Eagles",
-    "from": "Cleared",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-20T21:20:39+00:00",
-    "player": "John Franklin-Myers",
-    "team": "Tennessee Titans",
-    "from": "Active",
     "to": "Questionable"
   }
 ]
