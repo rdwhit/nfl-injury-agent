@@ -1,5 +1,103 @@
 [
   {
+    "ts": "2026-12-24T18:32:44+00:00",
+    "player": "C.J. Henderson",
+    "team": "Atlanta Falcons",
+    "from": "Active",
+    "to": "Questionable"
+  },
+  {
+    "ts": "2026-12-24T18:32:44+00:00",
+    "player": "Cameron Thomas",
+    "team": "Atlanta Falcons",
+    "from": "Active",
+    "to": "Questionable"
+  },
+  {
+    "ts": "2026-12-24T18:32:44+00:00",
+    "player": "Chris Lindstrom",
+    "team": "Atlanta Falcons",
+    "from": "Questionable",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-24T18:32:44+00:00",
+    "player": "Olamide Zaccheaus",
+    "team": "Atlanta Falcons",
+    "from": "Questionable",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-24T18:32:44+00:00",
+    "player": "Gervon Dexter Sr.",
+    "team": "Atlanta Falcons",
+    "from": "Questionable",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-24T18:32:44+00:00",
+    "player": "Kyle Dugger",
+    "team": "Cincinnati Bengals",
+    "from": "Questionable",
+    "to": "Out"
+  },
+  {
+    "ts": "2026-12-24T18:32:44+00:00",
+    "player": "Alex Singleton",
+    "team": "Denver Broncos",
+    "from": "Questionable",
+    "to": "Out"
+  },
+  {
+    "ts": "2026-12-24T18:32:44+00:00",
+    "player": "Justin Walley",
+    "team": "Indianapolis Colts",
+    "from": "Questionable",
+    "to": "Out"
+  },
+  {
+    "ts": "2026-12-24T18:32:44+00:00",
+    "player": "Jalen Reagor",
+    "team": "Miami Dolphins",
+    "from": "Questionable",
+    "to": "Doubtful"
+  },
+  {
+    "ts": "2026-12-24T18:32:44+00:00",
+    "player": "Jack Westover",
+    "team": "New England Patriots",
+    "from": "Available",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-24T18:32:44+00:00",
+    "player": "Quan Martin",
+    "team": "Washington Commanders",
+    "from": "Doubtful",
+    "to": "Out"
+  },
+  {
+    "ts": "2026-12-24T18:32:44+00:00",
+    "player": "Charles Omenihu",
+    "team": "Washington Commanders",
+    "from": "Questionable",
+    "to": "Out"
+  },
+  {
+    "ts": "2026-12-24T18:32:44+00:00",
+    "player": "Treylon Burks",
+    "team": "Washington Commanders",
+    "from": "Doubtful",
+    "to": "Out"
+  },
+  {
+    "ts": "2026-12-24T18:32:44+00:00",
+    "player": "Will Campbell",
+    "team": "New England Patriots",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-24T09:59:28+00:00",
     "player": "Dominick Puni",
     "team": "San Francisco 49ers",
@@ -3398,104 +3496,6 @@
     "ts": "2026-12-21T22:27:05+00:00",
     "player": "Jared Harrison-Hunte",
     "team": "Arizona Cardinals",
-    "from": "Out",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-21T22:27:05+00:00",
-    "player": "Hayden Conner",
-    "team": "Arizona Cardinals",
-    "from": "Out",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-21T22:27:05+00:00",
-    "player": "Joey Aguilar",
-    "team": "Arizona Cardinals",
-    "from": "Out",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-21T22:27:05+00:00",
-    "player": "Riley Wilson",
-    "team": "Arizona Cardinals",
-    "from": "Out",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-21T22:27:05+00:00",
-    "player": "L.J. Collier",
-    "team": "Arizona Cardinals",
-    "from": "Questionable",
-    "to": "Out"
-  },
-  {
-    "ts": "2026-12-21T22:27:05+00:00",
-    "player": "Jayden Williams",
-    "team": "Arizona Cardinals",
-    "from": "Questionable",
-    "to": "Out"
-  },
-  {
-    "ts": "2026-12-21T22:27:05+00:00",
-    "player": "Josh Johnson",
-    "team": "Arizona Cardinals",
-    "from": "Out",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-21T22:27:05+00:00",
-    "player": "Robert Longerbeam",
-    "team": "Atlanta Falcons",
-    "from": "Out",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-21T22:27:05+00:00",
-    "player": "Jam Miller",
-    "team": "Atlanta Falcons",
-    "from": "Out",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-21T22:27:05+00:00",
-    "player": "Jack Strand",
-    "team": "Atlanta Falcons",
-    "from": "Out",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-21T22:27:05+00:00",
-    "player": "Olamide Zaccheaus",
-    "team": "Atlanta Falcons",
-    "from": "Out",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-21T22:27:05+00:00",
-    "player": "Cameron Williams",
-    "team": "Atlanta Falcons",
-    "from": "Out",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-21T22:27:05+00:00",
-    "player": "Joe Fagnano",
-    "team": "Baltimore Ravens",
-    "from": "Cleared",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-21T22:27:05+00:00",
-    "player": "Aeneas Peebles",
-    "team": "Baltimore Ravens",
-    "from": "Out",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-21T22:27:05+00:00",
-    "player": "Emery Jones Jr.",
-    "team": "Baltimore Ravens",
     "from": "Out",
     "to": "Active"
   }
