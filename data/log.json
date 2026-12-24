@@ -1,5 +1,47 @@
 [
   {
+    "ts": "2026-12-24T09:59:28+00:00",
+    "player": "Dominick Puni",
+    "team": "San Francisco 49ers",
+    "from": "Cleared",
+    "to": "Questionable"
+  },
+  {
+    "ts": "2026-12-24T09:59:28+00:00",
+    "player": "Upton Stout",
+    "team": "San Francisco 49ers",
+    "from": "Cleared",
+    "to": "Questionable"
+  },
+  {
+    "ts": "2026-12-24T09:59:28+00:00",
+    "player": "Siran Neal",
+    "team": "San Francisco 49ers",
+    "from": "Cleared",
+    "to": "Questionable"
+  },
+  {
+    "ts": "2026-12-24T09:59:28+00:00",
+    "player": "Keenan Allen",
+    "team": "San Francisco 49ers",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-24T09:59:28+00:00",
+    "player": "George Kittle",
+    "team": "San Francisco 49ers",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-24T09:59:28+00:00",
+    "player": "Brock Purdy",
+    "team": "San Francisco 49ers",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-24T01:15:30+00:00",
     "player": "Lake McRee",
     "team": "Arizona Cardinals",
@@ -3455,48 +3497,6 @@
     "player": "Emery Jones Jr.",
     "team": "Baltimore Ravens",
     "from": "Out",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-21T22:27:05+00:00",
-    "player": "John Jenkins",
-    "team": "Baltimore Ravens",
-    "from": "Out",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-21T22:27:05+00:00",
-    "player": "Adam Randall",
-    "team": "Baltimore Ravens",
-    "from": "Out",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-21T22:27:05+00:00",
-    "player": "Rayshawn Jenkins",
-    "team": "Baltimore Ravens",
-    "from": "Out",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-21T22:27:05+00:00",
-    "player": "Roger Rosengarten",
-    "team": "Baltimore Ravens",
-    "from": "Cleared",
-    "to": "Questionable"
-  },
-  {
-    "ts": "2026-12-21T22:27:05+00:00",
-    "player": "Elijah Sarratt",
-    "team": "Baltimore Ravens",
-    "from": "Cleared",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-21T22:27:05+00:00",
-    "player": "Rashod Bateman",
-    "team": "Baltimore Ravens",
-    "from": "Cleared",
     "to": "Active"
   }
 ]
