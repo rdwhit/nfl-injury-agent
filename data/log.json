@@ -1,5 +1,68 @@
 [
   {
+    "ts": "2026-12-25T10:03:54+00:00",
+    "player": "Isaiah Williams",
+    "team": "New York Jets",
+    "from": "Cleared",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-25T10:03:54+00:00",
+    "player": "Dallas Goedert",
+    "team": "Philadelphia Eagles",
+    "from": "Cleared",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-25T10:03:54+00:00",
+    "player": "DeVonta Smith",
+    "team": "Philadelphia Eagles",
+    "from": "Cleared",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-25T10:03:54+00:00",
+    "player": "Jeremiah Trotter Jr.",
+    "team": "Philadelphia Eagles",
+    "from": "Active",
+    "to": "Questionable"
+  },
+  {
+    "ts": "2026-12-25T10:03:54+00:00",
+    "player": "Moro Ojomo",
+    "team": "Philadelphia Eagles",
+    "from": "Cleared",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-25T10:03:54+00:00",
+    "player": "Zach Ertz",
+    "team": "Philadelphia Eagles",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-25T10:03:54+00:00",
+    "player": "Cole Payton",
+    "team": "Philadelphia Eagles",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-25T10:03:54+00:00",
+    "player": "Elijah Moore",
+    "team": "Philadelphia Eagles",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-25T10:03:54+00:00",
+    "player": "Caullin Lacy",
+    "team": "New York Jets",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-25T01:10:44+00:00",
     "player": "Isaac Seumalo",
     "team": "Arizona Cardinals",
@@ -3433,69 +3496,6 @@
     "ts": "2026-12-22T06:11:51+00:00",
     "player": "Matt Hibner",
     "team": "Baltimore Ravens",
-    "from": "Cleared",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-22T06:11:51+00:00",
-    "player": "Ja'Tavion Sanders",
-    "team": "Carolina Panthers",
-    "from": "Cleared",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-22T06:11:51+00:00",
-    "player": "Jerry Jeudy",
-    "team": "Cleveland Browns",
-    "from": "Cleared",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-22T06:11:51+00:00",
-    "player": "LT Overton",
-    "team": "Dallas Cowboys",
-    "from": "Cleared",
-    "to": "Injured Reserve"
-  },
-  {
-    "ts": "2026-12-22T06:11:51+00:00",
-    "player": "Tyler Booker",
-    "team": "Dallas Cowboys",
-    "from": "Cleared",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-22T06:11:51+00:00",
-    "player": "Tyler Badie",
-    "team": "Denver Broncos",
-    "from": "Cleared",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-22T06:11:51+00:00",
-    "player": "Chuck Clark",
-    "team": "Detroit Lions",
-    "from": "Suspended",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-22T06:11:51+00:00",
-    "player": "Bobby Wagner",
-    "team": "Detroit Lions",
-    "from": "Cleared",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-22T06:11:51+00:00",
-    "player": "Devin White",
-    "team": "Detroit Lions",
-    "from": "Cleared",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-22T06:11:51+00:00",
-    "player": "Jonnu Smith",
-    "team": "Green Bay Packers",
     "from": "Cleared",
     "to": "Active"
   }
