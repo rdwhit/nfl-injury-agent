@@ -1,5 +1,40 @@
 [
   {
+    "ts": "2026-12-26T17:32:18+00:00",
+    "player": "Roschon Johnson",
+    "team": "Chicago Bears",
+    "from": "Cleared",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-26T17:32:18+00:00",
+    "player": "Kalif Raymond",
+    "team": "Chicago Bears",
+    "from": "Cleared",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-26T17:32:18+00:00",
+    "player": "Pat Freiermuth",
+    "team": "Pittsburgh Steelers",
+    "from": "Questionable",
+    "to": "Out"
+  },
+  {
+    "ts": "2026-12-26T17:32:18+00:00",
+    "player": "Jahdae Walker",
+    "team": "Chicago Bears",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2026-12-26T17:32:18+00:00",
+    "player": "Hayden Large",
+    "team": "Chicago Bears",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-26T09:36:57+00:00",
     "player": "Dalton Kincaid",
     "team": "Buffalo Bills",
@@ -3461,41 +3496,6 @@
     "ts": "2026-12-23T05:33:57+00:00",
     "player": "Quenton Nelson",
     "team": "Seattle Seahawks",
-    "from": "Active",
-    "to": "Questionable"
-  },
-  {
-    "ts": "2026-12-23T05:33:57+00:00",
-    "player": "Nicholas Singleton",
-    "team": "Tennessee Titans",
-    "from": "Cleared",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-23T05:33:57+00:00",
-    "player": "Van Jefferson",
-    "team": "Washington Commanders",
-    "from": "Cleared",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-23T05:33:57+00:00",
-    "player": "Deatrich Wise Jr.",
-    "team": "Washington Commanders",
-    "from": "Cleared",
-    "to": "Questionable"
-  },
-  {
-    "ts": "2026-12-23T05:33:57+00:00",
-    "player": "Jordan Magee",
-    "team": "Washington Commanders",
-    "from": "Active",
-    "to": "Questionable"
-  },
-  {
-    "ts": "2026-12-23T05:33:57+00:00",
-    "player": "K'Lavon Chaisson",
-    "team": "Washington Commanders",
     "from": "Active",
     "to": "Questionable"
   }
