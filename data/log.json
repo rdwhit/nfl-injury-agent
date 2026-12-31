@@ -1,5 +1,26 @@
 [
   {
+    "ts": "2026-12-31T14:10:17+00:00",
+    "player": "DeWayne Carter",
+    "team": "Buffalo Bills",
+    "from": "Available",
+    "to": "Questionable"
+  },
+  {
+    "ts": "2026-12-31T14:10:17+00:00",
+    "player": "RJ Mickens",
+    "team": "Los Angeles Chargers",
+    "from": "Questionable",
+    "to": "Active"
+  },
+  {
+    "ts": "2026-12-31T14:10:17+00:00",
+    "player": "Te'Cory Couch",
+    "team": "Buffalo Bills",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
     "ts": "2026-12-31T05:47:17+00:00",
     "player": "Budda Baker",
     "team": "Arizona Cardinals",
@@ -3477,26 +3498,5 @@
     "team": "Minnesota Vikings",
     "from": "Cleared",
     "to": "Active"
-  },
-  {
-    "ts": "2026-12-29T06:40:42+00:00",
-    "player": "Quincy Riley",
-    "team": "New Orleans Saints",
-    "from": "Cleared",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-29T06:40:42+00:00",
-    "player": "Jameis Winston",
-    "team": "New York Giants",
-    "from": "Cleared",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-29T06:40:42+00:00",
-    "player": "J.J. McCarthy",
-    "team": "New York Giants",
-    "from": "Active",
-    "to": "Questionable"
   }
 ]
