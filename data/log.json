@@ -1,5 +1,89 @@
 [
   {
+    "ts": "2027-01-01T17:13:33+00:00",
+    "player": "Justice Hill",
+    "team": "Baltimore Ravens",
+    "from": "Cleared",
+    "to": "Active"
+  },
+  {
+    "ts": "2027-01-01T17:13:33+00:00",
+    "player": "Jacoby Brissett",
+    "team": "Baltimore Ravens",
+    "from": "Cleared",
+    "to": "Active"
+  },
+  {
+    "ts": "2027-01-01T17:13:33+00:00",
+    "player": "Sam Roush",
+    "team": "Chicago Bears",
+    "from": "Questionable",
+    "to": "Out"
+  },
+  {
+    "ts": "2027-01-01T17:13:33+00:00",
+    "player": "Bryan Cook",
+    "team": "Cincinnati Bengals",
+    "from": "Out",
+    "to": "Questionable"
+  },
+  {
+    "ts": "2027-01-01T17:13:33+00:00",
+    "player": "CeeDee Lamb",
+    "team": "Dallas Cowboys",
+    "from": "Questionable",
+    "to": "Doubtful"
+  },
+  {
+    "ts": "2027-01-01T17:13:33+00:00",
+    "player": "Tanor Bortolini",
+    "team": "Indianapolis Colts",
+    "from": "Questionable",
+    "to": "Active"
+  },
+  {
+    "ts": "2027-01-01T17:13:33+00:00",
+    "player": "Adam Butler",
+    "team": "Las Vegas Raiders",
+    "from": "Active",
+    "to": "Questionable"
+  },
+  {
+    "ts": "2027-01-01T17:13:33+00:00",
+    "player": "Jarrett Kingston",
+    "team": "Miami Dolphins",
+    "from": "Cleared",
+    "to": "Out"
+  },
+  {
+    "ts": "2027-01-01T17:13:33+00:00",
+    "player": "Michael Taaffe",
+    "team": "Miami Dolphins",
+    "from": "Questionable",
+    "to": "Doubtful"
+  },
+  {
+    "ts": "2027-01-01T17:13:33+00:00",
+    "player": "Chris Bell",
+    "team": "Miami Dolphins",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2027-01-01T17:13:33+00:00",
+    "player": "Emery Jones Jr.",
+    "team": "Baltimore Ravens",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2027-01-01T17:13:33+00:00",
+    "player": "Adam Randall",
+    "team": "Baltimore Ravens",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
     "ts": "2027-01-01T06:08:33+00:00",
     "player": "Kendal Daniels",
     "team": "Atlanta Falcons",
@@ -3412,90 +3496,6 @@
     "ts": "2026-12-29T23:18:33+00:00",
     "player": "Krys Barnes",
     "team": "Cleveland Browns",
-    "from": "Available",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-29T23:18:33+00:00",
-    "player": "Maliek Collins",
-    "team": "Cleveland Browns",
-    "from": "Out",
-    "to": "Injured Reserve"
-  },
-  {
-    "ts": "2026-12-29T23:18:33+00:00",
-    "player": "Chris Hubbard",
-    "team": "Detroit Lions",
-    "from": "Questionable",
-    "to": "Out"
-  },
-  {
-    "ts": "2026-12-29T23:18:33+00:00",
-    "player": "Blake Miller",
-    "team": "Detroit Lions",
-    "from": "Out",
-    "to": "Questionable"
-  },
-  {
-    "ts": "2026-12-29T23:18:33+00:00",
-    "player": "Jake Bates",
-    "team": "Detroit Lions",
-    "from": "Cleared",
-    "to": "Active"
-  },
-  {
-    "ts": "2026-12-29T23:18:33+00:00",
-    "player": "Tommy Togiai",
-    "team": "Houston Texans",
-    "from": "Questionable",
-    "to": "Out"
-  },
-  {
-    "ts": "2026-12-29T23:18:33+00:00",
-    "player": "Dennis Gardeck",
-    "team": "Jacksonville Jaguars",
-    "from": "Questionable",
-    "to": "Injured Reserve"
-  },
-  {
-    "ts": "2026-12-29T23:18:33+00:00",
-    "player": "L'Jarius Sneed",
-    "team": "Kansas City Chiefs",
-    "from": "Active",
-    "to": "Questionable"
-  },
-  {
-    "ts": "2026-12-29T23:18:33+00:00",
-    "player": "Felix Anudike-Uzomah",
-    "team": "Kansas City Chiefs",
-    "from": "Doubtful",
-    "to": "Questionable"
-  },
-  {
-    "ts": "2026-12-29T23:18:33+00:00",
-    "player": "Xavier Worthy",
-    "team": "Kansas City Chiefs",
-    "from": "Active",
-    "to": "Questionable"
-  },
-  {
-    "ts": "2026-12-29T23:18:33+00:00",
-    "player": "Deane Leonard",
-    "team": "Los Angeles Chargers",
-    "from": "Cleared",
-    "to": "Injured Reserve"
-  },
-  {
-    "ts": "2026-12-29T23:18:33+00:00",
-    "player": "Teair Tart",
-    "team": "Los Angeles Chargers",
-    "from": "Questionable",
-    "to": "Injured Reserve"
-  },
-  {
-    "ts": "2026-12-29T23:18:33+00:00",
-    "player": "Jayden Price",
-    "team": "Miami Dolphins",
     "from": "Available",
     "to": "Active"
   }
