@@ -1,5 +1,131 @@
 [
   {
+    "ts": "2027-01-02T05:37:47+00:00",
+    "player": "Zavier Scott",
+    "team": "Chicago Bears",
+    "from": "Cleared",
+    "to": "Injured Reserve"
+  },
+  {
+    "ts": "2027-01-02T05:37:47+00:00",
+    "player": "Dexter Lawrence II",
+    "team": "Cincinnati Bengals",
+    "from": "Cleared",
+    "to": "Active"
+  },
+  {
+    "ts": "2027-01-02T05:37:47+00:00",
+    "player": "Giovanni Manu",
+    "team": "Detroit Lions",
+    "from": "Cleared",
+    "to": "Out"
+  },
+  {
+    "ts": "2027-01-02T05:37:47+00:00",
+    "player": "Thomas Harper",
+    "team": "Detroit Lions",
+    "from": "Cleared",
+    "to": "Injured Reserve"
+  },
+  {
+    "ts": "2027-01-02T05:37:47+00:00",
+    "player": "Jack Campbell",
+    "team": "Detroit Lions",
+    "from": "Cleared",
+    "to": "Injured Reserve"
+  },
+  {
+    "ts": "2027-01-02T05:37:47+00:00",
+    "player": "Austin Trammell",
+    "team": "Jacksonville Jaguars",
+    "from": "Cleared",
+    "to": "Active"
+  },
+  {
+    "ts": "2027-01-02T05:37:47+00:00",
+    "player": "Keenan Allen",
+    "team": "San Francisco 49ers",
+    "from": "Cleared",
+    "to": "Active"
+  },
+  {
+    "ts": "2027-01-02T05:37:47+00:00",
+    "player": "Julian Neal",
+    "team": "Seattle Seahawks",
+    "from": "Cleared",
+    "to": "Injured Reserve"
+  },
+  {
+    "ts": "2027-01-02T05:37:47+00:00",
+    "player": "Jauan Jennings",
+    "team": "Washington Commanders",
+    "from": "Cleared",
+    "to": "Active"
+  },
+  {
+    "ts": "2027-01-02T05:37:47+00:00",
+    "player": "Caleb Williams",
+    "team": "Chicago Bears",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2027-01-02T05:37:47+00:00",
+    "player": "Isaac TeSlaa",
+    "team": "Detroit Lions",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2027-01-02T05:37:47+00:00",
+    "player": "Jameson Williams",
+    "team": "Detroit Lions",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2027-01-02T05:37:47+00:00",
+    "player": "Jared Goff",
+    "team": "Detroit Lions",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2027-01-02T05:37:47+00:00",
+    "player": "Bhayshul Tuten",
+    "team": "Jacksonville Jaguars",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2027-01-02T05:37:47+00:00",
+    "player": "Eddy Pineiro",
+    "team": "San Francisco 49ers",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2027-01-02T05:37:47+00:00",
+    "player": "Colbie Young",
+    "team": "Cincinnati Bengals",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2027-01-02T05:37:47+00:00",
+    "player": "Rachaad White",
+    "team": "Washington Commanders",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
+    "ts": "2027-01-02T05:37:47+00:00",
+    "player": "Deven Eastern",
+    "team": "Seattle Seahawks",
+    "from": "Active",
+    "to": "Cleared"
+  },
+  {
     "ts": "2027-01-01T23:25:31+00:00",
     "player": "Kedon Slovis",
     "team": "Arizona Cardinals",
@@ -3369,132 +3495,6 @@
   {
     "ts": "2026-12-31T05:47:17+00:00",
     "player": "Kayvon Thibodeaux",
-    "team": "New York Giants",
-    "from": "Active",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-31T05:47:17+00:00",
-    "player": "Jaydn Ott",
-    "team": "Kansas City Chiefs",
-    "from": "Active",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-31T05:47:17+00:00",
-    "player": "Tommy Townsend",
-    "team": "Tennessee Titans",
-    "from": "Injured Reserve",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-31T05:47:17+00:00",
-    "player": "Tyrell Shavers",
-    "team": "Buffalo Bills",
-    "from": "Active",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-31T05:47:17+00:00",
-    "player": "Jayden Williams",
-    "team": "Arizona Cardinals",
-    "from": "Injured Reserve",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-31T05:47:17+00:00",
-    "player": "Eyioma Uwazurike",
-    "team": "Denver Broncos",
-    "from": "Active",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-31T05:47:17+00:00",
-    "player": "Harrison Phillips",
-    "team": "New York Jets",
-    "from": "Active",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-31T05:47:17+00:00",
-    "player": "Tristan Wirfs",
-    "team": "Tampa Bay Buccaneers",
-    "from": "Injured Reserve",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-31T05:47:17+00:00",
-    "player": "Josh Johnson",
-    "team": "Arizona Cardinals",
-    "from": "Active",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-31T05:47:17+00:00",
-    "player": "Kameron Johnson",
-    "team": "Tampa Bay Buccaneers",
-    "from": "Injured Reserve",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-31T05:47:17+00:00",
-    "player": "DaRon Bland",
-    "team": "Dallas Cowboys",
-    "from": "Injured Reserve",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-31T05:47:17+00:00",
-    "player": "Mason McCormick",
-    "team": "Pittsburgh Steelers",
-    "from": "Injured Reserve",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-31T05:47:17+00:00",
-    "player": "Jalen McLeod",
-    "team": "Jacksonville Jaguars",
-    "from": "Active",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-31T05:47:17+00:00",
-    "player": "Isaac Guerendo",
-    "team": "San Francisco 49ers",
-    "from": "Out",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-31T05:47:17+00:00",
-    "player": "Jaishawn Barham",
-    "team": "Dallas Cowboys",
-    "from": "Active",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-31T05:47:17+00:00",
-    "player": "Jack Sawyer",
-    "team": "Pittsburgh Steelers",
-    "from": "Active",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-31T05:47:17+00:00",
-    "player": "Esezi Otomewo",
-    "team": "Pittsburgh Steelers",
-    "from": "Active",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-31T05:47:17+00:00",
-    "player": "Jason Marshall Jr.",
-    "team": "Miami Dolphins",
-    "from": "Active",
-    "to": "Cleared"
-  },
-  {
-    "ts": "2026-12-31T05:47:17+00:00",
-    "player": "Korie Black",
     "team": "New York Giants",
     "from": "Active",
     "to": "Cleared"
